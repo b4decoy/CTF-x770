@@ -6,6 +6,7 @@
       {
         "id": "cebcb12f064c8ff8",
         "type": "tabs",
+        "dimension": 49.93654822335025,
         "children": [
           {
             "id": "8229292f9eac203a",
@@ -13,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vm_name/4. CTF-Scan-Report.md",
-                "mode": "source",
+                "file": "vm_name/3. EXPLOIT DEVELOPMENT.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "4. CTF-Scan-Report"
+              "title": "3. EXPLOIT DEVELOPMENT"
             }
           },
           {
@@ -38,6 +39,7 @@
       {
         "id": "d28ad1859fa71c52",
         "type": "tabs",
+        "dimension": 50.06345177664975,
         "children": [
           {
             "id": "93b34e3460202609",
@@ -124,7 +126,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "vm_name/4. CTF-Scan-Report.md",
+                "file": "vm_name/3. EXPLOIT DEVELOPMENT.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -134,7 +136,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 4. CTF-Scan-Report"
+              "title": "Backlinks for 3. EXPLOIT DEVELOPMENT"
             }
           },
           {
@@ -215,17 +217,17 @@
   },
   "active": "8229292f9eac203a",
   "lastOpenFiles": [
+    "x0x/kp12.png",
     "vm_name/3. EXPLOIT DEVELOPMENT.md",
     "vm_name/2. ENUMERATION & VULNERABILITY.md",
-    "vm_name/1. Scanning.md",
     "vm_name/4. CTF-Scan-Report.md",
+    "vm_name/1. Scanning.md",
     "vm_name/5. Action on Objection.md",
     "vm_name/4. Installtion.md",
     "reports/sample-pentest-report.md",
     "reports/executive-summary-template.md",
     "vms/Kioptix.md",
     "vms/2. Scanning.md",
-    "x0x/kp12.png",
     "x0x/kp11.png",
     "x0x/kp10.png",
     "x0x/kp9.png",
